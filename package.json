@@ -1,0 +1,13 @@
+{
+  "name": "mcp-sql-generator",
+  "version": "1.0.0",
+  "description": "MCP Client for SQL Generation",
+  "main": "sql-generator.mjs",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1",
+    "ollama": "^0.5.12",
+    "eventsource": "^2.0.2",
+    "dotenv": "^16.4.1"
+  }
+}
